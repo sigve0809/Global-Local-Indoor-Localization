@@ -1,0 +1,578 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		4C87B94F2D9AFAC700FA7159 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4C87B9342D9AFAC400FA7159 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4C87B93B2D9AFAC400FA7159;
+			remoteInfo = RouterLocalization;
+		};
+		4C87B9592D9AFAC700FA7159 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4C87B9342D9AFAC400FA7159 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4C87B93B2D9AFAC400FA7159;
+			remoteInfo = RouterLocalization;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4C87B93C2D9AFAC400FA7159 /* RouterLocalization.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RouterLocalization.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4C87B94E2D9AFAC700FA7159 /* RouterLocalizationTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RouterLocalizationTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4C87B9582D9AFAC700FA7159 /* RouterLocalizationUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RouterLocalizationUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		4C87B9B72D9B21D800FA7159 /* Exceptions for "RouterLocalization" folder in "RouterLocalization" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 4C87B93B2D9AFAC400FA7159 /* RouterLocalization */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		4C87B93E2D9AFAC400FA7159 /* RouterLocalization */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4C87B9B72D9B21D800FA7159 /* Exceptions for "RouterLocalization" folder in "RouterLocalization" target */,
+			);
+			path = RouterLocalization;
+			sourceTree = "<group>";
+		};
+		4C87B9512D9AFAC700FA7159 /* RouterLocalizationTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RouterLocalizationTests;
+			sourceTree = "<group>";
+		};
+		4C87B95B2D9AFAC700FA7159 /* RouterLocalizationUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RouterLocalizationUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4C87B9392D9AFAC400FA7159 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C87B94B2D9AFAC700FA7159 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C87B9552D9AFAC700FA7159 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4C87B9332D9AFAC400FA7159 = {
+			isa = PBXGroup;
+			children = (
+				4C87B93E2D9AFAC400FA7159 /* RouterLocalization */,
+				4C87B9512D9AFAC700FA7159 /* RouterLocalizationTests */,
+				4C87B95B2D9AFAC700FA7159 /* RouterLocalizationUITests */,
+				4C87B93D2D9AFAC400FA7159 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4C87B93D2D9AFAC400FA7159 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4C87B93C2D9AFAC400FA7159 /* RouterLocalization.app */,
+				4C87B94E2D9AFAC700FA7159 /* RouterLocalizationTests.xctest */,
+				4C87B9582D9AFAC700FA7159 /* RouterLocalizationUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4C87B93B2D9AFAC400FA7159 /* RouterLocalization */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4C87B9622D9AFAC700FA7159 /* Build configuration list for PBXNativeTarget "RouterLocalization" */;
+			buildPhases = (
+				4C87B9382D9AFAC400FA7159 /* Sources */,
+				4C87B9392D9AFAC400FA7159 /* Frameworks */,
+				4C87B93A2D9AFAC400FA7159 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				4C87B93E2D9AFAC400FA7159 /* RouterLocalization */,
+			);
+			name = RouterLocalization;
+			packageProductDependencies = (
+			);
+			productName = RouterLocalization;
+			productReference = 4C87B93C2D9AFAC400FA7159 /* RouterLocalization.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4C87B94D2D9AFAC700FA7159 /* RouterLocalizationTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4C87B9652D9AFAC700FA7159 /* Build configuration list for PBXNativeTarget "RouterLocalizationTests" */;
+			buildPhases = (
+				4C87B94A2D9AFAC700FA7159 /* Sources */,
+				4C87B94B2D9AFAC700FA7159 /* Frameworks */,
+				4C87B94C2D9AFAC700FA7159 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4C87B9502D9AFAC700FA7159 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4C87B9512D9AFAC700FA7159 /* RouterLocalizationTests */,
+			);
+			name = RouterLocalizationTests;
+			packageProductDependencies = (
+			);
+			productName = RouterLocalizationTests;
+			productReference = 4C87B94E2D9AFAC700FA7159 /* RouterLocalizationTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4C87B9572D9AFAC700FA7159 /* RouterLocalizationUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4C87B9682D9AFAC700FA7159 /* Build configuration list for PBXNativeTarget "RouterLocalizationUITests" */;
+			buildPhases = (
+				4C87B9542D9AFAC700FA7159 /* Sources */,
+				4C87B9552D9AFAC700FA7159 /* Frameworks */,
+				4C87B9562D9AFAC700FA7159 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4C87B95A2D9AFAC700FA7159 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4C87B95B2D9AFAC700FA7159 /* RouterLocalizationUITests */,
+			);
+			name = RouterLocalizationUITests;
+			packageProductDependencies = (
+			);
+			productName = RouterLocalizationUITests;
+			productReference = 4C87B9582D9AFAC700FA7159 /* RouterLocalizationUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4C87B9342D9AFAC400FA7159 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					4C87B93B2D9AFAC400FA7159 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					4C87B94D2D9AFAC700FA7159 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 4C87B93B2D9AFAC400FA7159;
+					};
+					4C87B9572D9AFAC700FA7159 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 4C87B93B2D9AFAC400FA7159;
+					};
+				};
+			};
+			buildConfigurationList = 4C87B9372D9AFAC400FA7159 /* Build configuration list for PBXProject "RouterLocalization" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4C87B9332D9AFAC400FA7159;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4C87B93D2D9AFAC400FA7159 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4C87B93B2D9AFAC400FA7159 /* RouterLocalization */,
+				4C87B94D2D9AFAC700FA7159 /* RouterLocalizationTests */,
+				4C87B9572D9AFAC700FA7159 /* RouterLocalizationUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4C87B93A2D9AFAC400FA7159 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C87B94C2D9AFAC700FA7159 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C87B9562D9AFAC700FA7159 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4C87B9382D9AFAC400FA7159 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C87B94A2D9AFAC700FA7159 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4C87B9542D9AFAC700FA7159 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4C87B9502D9AFAC700FA7159 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4C87B93B2D9AFAC400FA7159 /* RouterLocalization */;
+			targetProxy = 4C87B94F2D9AFAC700FA7159 /* PBXContainerItemProxy */;
+		};
+		4C87B95A2D9AFAC700FA7159 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4C87B93B2D9AFAC400FA7159 /* RouterLocalization */;
+			targetProxy = 4C87B9592D9AFAC700FA7159 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4C87B9602D9AFAC700FA7159 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4C87B9612D9AFAC700FA7159 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4C87B9632D9AFAC700FA7159 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"RouterLocalization/Preview Content\"";
+				DEVELOPMENT_TEAM = R97VCMH3AK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(PROJECT_DIR)/RouterLocalization/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Sigve-Berg-Langva.RouterLocalization";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4C87B9642D9AFAC700FA7159 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"RouterLocalization/Preview Content\"";
+				DEVELOPMENT_TEAM = R97VCMH3AK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(PROJECT_DIR)/RouterLocalization/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Sigve-Berg-Langva.RouterLocalization";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4C87B9662D9AFAC700FA7159 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R97VCMH3AK;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Sigve-Berg-Langva.RouterLocalizationTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RouterLocalization.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RouterLocalization";
+			};
+			name = Debug;
+		};
+		4C87B9672D9AFAC700FA7159 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R97VCMH3AK;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Sigve-Berg-Langva.RouterLocalizationTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RouterLocalization.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RouterLocalization";
+			};
+			name = Release;
+		};
+		4C87B9692D9AFAC700FA7159 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R97VCMH3AK;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Sigve-Berg-Langva.RouterLocalizationUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RouterLocalization;
+			};
+			name = Debug;
+		};
+		4C87B96A2D9AFAC700FA7159 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R97VCMH3AK;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Sigve-Berg-Langva.RouterLocalizationUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RouterLocalization;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4C87B9372D9AFAC400FA7159 /* Build configuration list for PBXProject "RouterLocalization" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4C87B9602D9AFAC700FA7159 /* Debug */,
+				4C87B9612D9AFAC700FA7159 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4C87B9622D9AFAC700FA7159 /* Build configuration list for PBXNativeTarget "RouterLocalization" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4C87B9632D9AFAC700FA7159 /* Debug */,
+				4C87B9642D9AFAC700FA7159 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4C87B9652D9AFAC700FA7159 /* Build configuration list for PBXNativeTarget "RouterLocalizationTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4C87B9662D9AFAC700FA7159 /* Debug */,
+				4C87B9672D9AFAC700FA7159 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4C87B9682D9AFAC700FA7159 /* Build configuration list for PBXNativeTarget "RouterLocalizationUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4C87B9692D9AFAC700FA7159 /* Debug */,
+				4C87B96A2D9AFAC700FA7159 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4C87B9342D9AFAC400FA7159 /* Project object */;
+}

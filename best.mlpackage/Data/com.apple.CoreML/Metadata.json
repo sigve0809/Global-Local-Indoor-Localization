@@ -1,0 +1,17 @@
+{
+  "MLModelVersionStringKey" : "8.3.27",
+  "MLModelDescriptionKey" : "Ultralytics best model trained on \/home\/sigve0809\/projects\/yolov8\/dataset\/data.yaml",
+  "MLModelCreatorDefinedKey" : {
+    "stride" : "32",
+    "Confidence threshold" : "0.70",
+    "IoU threshold" : "0.45",
+    "docs" : "https:\/\/docs.ultralytics.com",
+    "task" : "detect",
+    "imgsz" : "[640, 640]",
+    "date" : "2024-12-15T21:14:24.822308",
+    "batch" : "1",
+    "names" : "{0: 'Telia C1'}"
+  },
+  "MLModelAuthorKey" : "Ultralytics",
+  "MLModelLicenseKey" : "AGPL-3.0 License (https:\/\/ultralytics.com\/license)"
+}
